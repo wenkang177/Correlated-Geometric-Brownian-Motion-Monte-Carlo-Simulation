@@ -77,10 +77,10 @@ Thus, the generated random shocks $Z_c$ accurately preserve the historical corre
 ### Visualizations
 
 * **CAGR vs. Sharpe Ratio Distribution:**  
-  ![CAGR vs Sharpe Ratio](path/to/cagr_vs_sharpe.png)
+<img src="CAGR_SharpeR.png">
 
 * **ROI vs. Maximum Drawdown Distribution:**  
-  ![ROI vs Max Drawdown](path/to/roi_vs_max_drawdown.png)
+<img src="ROI_MaxDraw.png">
 
 ---
 
